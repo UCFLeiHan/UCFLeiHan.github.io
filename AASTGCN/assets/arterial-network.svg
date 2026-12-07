@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+  <title>AASTGCN study network in eastern Orlando</title>
+  <rect x="0.75" y="0.75" width="38.5" height="38.5" rx="8" fill="#f2f5f5" stroke="#a6b6be" stroke-width="1.5"/>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Semoran Boulevard and Alafaya Trail, simplified for tab-size rendering. -->
+    <path d="M6 6 Q11 10 11 15 V34 M25 5 V20" stroke="#526978" stroke-width="3.5"/>
+    <!-- Colonial Drive bends northeast at Semoran and continues east past Alafaya. -->
+    <path d="M4 24 H8 Q11 24 13 22 T18 20 H30 L33 21" stroke="#215d87" stroke-width="4.5"/>
+    <path d="M33 21 L36 22.2" stroke="#b2323d" stroke-width="4.5"/>
+  </g>
+  <g fill="#fff" stroke="#215d87" stroke-width="2.2">
+    <circle cx="11" cy="23.2" r="3"/>
+    <circle cx="25" cy="20" r="3"/>
+  </g>
+</svg>
