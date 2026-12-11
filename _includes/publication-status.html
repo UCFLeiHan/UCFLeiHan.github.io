@@ -1,0 +1,14 @@
+{%- assign publication = include.publication -%}
+{%- assign publication_year = publication.date | date: '%Y' -%}
+{%- assign publication_year = publication.year | default: publication_year -%}
+{%- case publication.status -%}
+  {%- when 'preprint' -%}
+    Preprint{% if publication.conference_acceptance %}. Accepted for the <i>{{ publication.conference_acceptance }}</i>{% endif %}
+  {%- when 'accepted' -%}
+    Accepted for the <i>{{ publication.venue }}</i>
+  {%- when 'under_review', 'under review' -%}
+    Under review at <i>{{ publication.venue }}</i>{% if publication_year %}, {{ publication_year }}{% endif %}
+  {%- else -%}
+    Published in <i>{{ publication.venue }}</i>{% if publication_year %}, {{ publication_year }}{% endif %}
+{%- endcase -%}
+{%- if publication.under_review_venue %}. Under review at <i>{{ publication.under_review_venue }}</i>{% endif -%}

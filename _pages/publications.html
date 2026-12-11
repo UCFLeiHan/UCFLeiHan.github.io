@@ -34,16 +34,7 @@ author_profile: true
     </select>
     <select id="publication-journal-filter" class="publication-filter-select" style="display: none;">
       <option value="">Select Journal</option>
-      {% assign all_venues = site.publications | map: 'venue' | uniq | sort %}
-      {% assign journal_venues = '' | split: ',' %}
-      {% for venue in all_venues %}
-        {% if venue and venue != 'Preprint' %}
-          {% assign venue_lower = venue | downcase %}
-          {% unless venue_lower contains 'conference' or venue_lower contains 'proceedings' %}
-            {% assign journal_venues = journal_venues | push: venue %}
-          {% endunless %}
-        {% endif %}
-      {% endfor %}
+      {% assign journal_venues = site.publications | where: 'category', 'journal' | map: 'venue' | uniq | sort %}
       {% for venue in journal_venues %}
         <option value="{{ venue | downcase }}" data-type="journal">{{ venue }}</option>
       {% endfor %}

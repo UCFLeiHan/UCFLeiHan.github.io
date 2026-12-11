@@ -34,8 +34,8 @@ layout: default
           <p class="page__date"><strong><i class="fa fa-fw fa-calendar" aria-hidden="true"></i> {{ site.data.ui-text[site.locale].date_label | default: "Published:" }}</strong> <time datetime="{{ page.modified | date: "%Y-%m-%d" }}">{{ page.modified | date: "%B %d, %Y" }}</time></p>
         {% endif %}
         
-        {% if page.status == 'preprint' %}
-          <p class="page__venue-info">Preprint{% if page.under_review_venue %}, Under Reviewed in <i>{{ page.under_review_venue }}</i>{% endif %}</p>
+        {% if page.collection == 'publications' and page.venue %}
+          <p class="page__venue-info">{% include publication-status.html publication=page %}</p>
         {% elsif page.venue and page.date %}
           <p class="page__venue-info">Published in <i>{{ page.venue }}</i>, {{ page.date | default: "1900-01-01" | date: "%Y" }} </p>
         {% elsif page.date %}

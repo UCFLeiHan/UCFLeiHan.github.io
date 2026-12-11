@@ -9,6 +9,21 @@ author_profile: true
 
 <div class="news-scroll-container">
   <div class="news-item">
+    <span class="news-date"><strong>2026:</strong></span>
+    <span class="news-text">Our paper on <a href="/publication/arterial-crash-risk-prediction">real-time arterial crash risk prediction</a> was accepted for the <strong>2027 TRB Annual Meeting</strong>. It combines connected vehicle, traffic signal, and weather data to predict and interpret crash risk.</span>
+  </div>
+
+  <div class="news-item">
+    <span class="news-date"><strong>11/2026:</strong></span>
+    <span class="news-text">Our <a href="/publication/2026-03-01-secondary-crash-likelihood-prediction">real-time secondary crash prediction paper</a> appeared in <em>IEEE Transactions on Intelligent Transportation Systems</em>. We developed a model that uses data available in real time to predict the likelihood of secondary crashes.</span>
+  </div>
+
+  <div class="news-item">
+    <span class="news-date"><strong>08–09/2026:</strong></span>
+    <span class="news-text">I’m serving as a <strong>Guest Editor</strong> for the <a href="https://www.mdpi.com/journal/futuretransp/special_issues/53WAS1L113">Data-Driven Approaches for Traffic Safety and Road Risk Management</a> special issue in <em>Future Transportation</em> and the <a href="https://onlinelibrary.wiley.com/doi/toc/10.1155/1409.SI-2026-001325">Large Language Models in Transportation</a> special issue in the <em>Journal of Advanced Transportation</em>.</span>
+  </div>
+
+  <div class="news-item">
     <span class="news-date"><strong>05/2026:</strong></span>
     <span class="news-text">I received my <strong>Ph.D. degree in Civil Engineering</strong> under the supervision of Dr. Mohamed Abdel-Aty from the University of Central Florida! Check it <a href="https://www.linkedin.com/posts/ucf-sst_ucf-sstlab-transportationengineering-activity-7460410259661266944-qC8A?utm_source=share&utm_medium=member_desktop&rcm=ACoAAEi5VJYBzuSWROkYS97HB8oDko_SEVylAz8" target="_blank" rel="noopener noreferrer">here</a>!</span>
   </div>

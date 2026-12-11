@@ -1,7 +1,7 @@
 ---
 title: "MMCAformer: Macro-Micro Cross-Attention Transformer for Traffic Speed Prediction with Microscopic Connected Vehicle Driving Behavior"
 collection: publications
-category: journal
+category: preprint
 permalink: /publication/2026-06-01-MMCAformer-freeway-speed-prediction
 
 authors: "<strong>Lei Han</strong>*, Mohamed Abdel-Aty, Younggun Kim, Yang-Jun Joo, Zubayer Islam"
@@ -9,7 +9,10 @@ venue: "Preprint"
 date: 2026-06-01
 year: 2026
 status: "preprint"
+conference_acceptance: "2026 TRB Annual Meeting"
 under_review_venue: "IEEE Transactions on Intelligent Transportation Systems"
+arxiv: "https://arxiv.org/abs/2602.16730"
+paperurl: "https://arxiv.org/abs/2602.16730"
 method: "Deep Learning"
 data: "Connected Vehicle Data"
 objects: "Traffic State Prediction; Risky Driving Behavior"

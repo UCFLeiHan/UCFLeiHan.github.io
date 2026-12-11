@@ -56,6 +56,8 @@ share: false
 
 Accurate traffic evaluation and prediction is critical for proactive traffic management in ITS. Traditional studies have relied on fixed sensors (e.g., loop detectors, microwave sensors, etc.), which have high costs and limited deployment to specific road types and small networks. Emerging CV data are obtained from individual vehicles without spatial restrictions, enabling coverage of large-scale urban road networks and diverse road types. Therefore, we utilize real-world CV data for both arterial and freeway network-level traffic evaluation and prediction.
 
+The [NPTOI Dashboard](/posts/nptoi-dashboard/) shows how we use connected vehicle data and traffic forecasts to monitor freeway and arterial networks.
+
 ## Urban Arterial Traffic State Prediction
 
 Prior CV-based studies on arterial traffic prediction (i.e., delay and queue) are limited to **simulated high-penetration scenarios or small networks**, which are hard to apply in real-world city-scale arterial networks. To address such gaps, we develop a CV data-based arterial traffic prediction framework with two components:
@@ -72,6 +74,7 @@ We test our method in a **large arterial network with 1,050 links (386.4 miles)*
 ### Related Publications
 
 - [Arterial Network Traffic State Prediction with Connected Vehicle Data: An Abnormality-Aware Spatiotemporal Network](/publication/2026-12-01-AASTGCN-arterial-traffic-state-prediction)
+- [AASTGCN project page](/AASTGCN/)
 
 ## Freeway Network Traffic Speed Prediction
 

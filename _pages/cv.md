@@ -665,6 +665,38 @@ html[data-theme="dark"] .cv-card:hover {
     <details>
       <summary>Projects</summary>
       <div class="cv-card-content">
+      <div class="cv-project-section-title">Postdoctoral Research Projects</div>
+
+      <div class="cv-project-item">
+        <div class="cv-project-title">Planning Florida’s Transportation Infrastructure for the Future</div>
+        <div class="cv-project-header">
+          <div class="cv-project-sponsor">Florida Department of Transportation Project, D7-26-01 ($250,000)</div>
+          <div class="cv-project-meta">October 2026 – Present</div>
+        </div>
+        <div class="cv-project-description">
+          <ul>
+            <li>Assessing digital twins, connected and automated vehicles, and AI for statewide transportation planning and operations.</li>
+            <li>Evaluating these applications for safety, mobility, cost-effectiveness, scalability, and interoperability.</li>
+            <li>Contributing to a technology integration roadmap and toolkit for FDOT.</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="cv-project-item">
+        <div class="cv-project-title"><a href="https://planhillsborough.org/ss4a-arterial-signal-timing/" target="_blank" rel="noopener noreferrer">Hillsborough County Arterial Signal Timing and Speed Management</a></div>
+        <div class="cv-project-header">
+          <div class="cv-project-sponsor">USDOT/FHWA Safe Streets and Roads for All Grant No. 693JJ32640485 ($2,508,498)</div>
+          <div class="cv-project-meta">June 2026 – June 2030</div>
+        </div>
+        <div class="cv-project-description">
+          <ul>
+            <li>Analyzing severe crashes, speeding-related crashes, and crashes involving vulnerable road users along the Hillsborough High Injury Network.</li>
+            <li>Combining crash, connected vehicle, and signal data to identify high-risk locations and targeted countermeasures.</li>
+            <li>Supporting supplemental safety planning for low-cost signal timing and speed management measures.</li>
+          </ul>
+        </div>
+      </div>
+
       <div class="cv-project-section-title">Ph.D. Research Projects</div>
       
       <div class="cv-project-item">
@@ -791,9 +823,18 @@ html[data-theme="dark"] .cv-card:hover {
       <summary>Academic Services</summary>
       <div class="cv-card-content">
       <div class="cv-service-section">
+        <h3 class="cv-service-section-title">Editorial Service</h3>
+        <ul class="cv-service-list">
+          <li>Early Career Editorial Board Member, <em>Future Transportation</em> (2026–Present)</li>
+          <li>Guest Editor, <em>Future Transportation</em>, <a href="https://www.mdpi.com/journal/futuretransp/special_issues/53WAS1L113" target="_blank" rel="noopener noreferrer">Data-Driven Approaches for Traffic Safety and Road Risk Management</a> (August 2026 – August 2027)</li>
+          <li>Guest Editor, <em>Journal of Advanced Transportation</em>, <a href="https://onlinelibrary.wiley.com/doi/toc/10.1155/1409.SI-2026-001325" target="_blank" rel="noopener noreferrer">Large Language Models in Transportation: Methods, Applications, and Responsible Deployment</a> (September 2026 – March 2027)</li>
+        </ul>
+      </div>
+
+      <div class="cv-service-section">
         <h3 class="cv-service-section-title">Journal Reviewer</h3>
         <ul class="cv-service-list">
-          <li><a href="https://www.journals.elsevier.com/accident-analysis-and-prevention" target="_blank" rel="noopener noreferrer">Accident Analysis & Prevention</a> (JCR Q1, reviewed 10 papers by 2025)</li>
+          <li><a href="https://www.journals.elsevier.com/accident-analysis-and-prevention" target="_blank" rel="noopener noreferrer">Accident Analysis & Prevention</a> (JCR Q1, reviewed 35 papers by 2026)</li>
           <li><a href="https://www.journals.elsevier.com/transportation-research-part-a-policy-and-practice" target="_blank" rel="noopener noreferrer">Transportation Research Part A: Policy and Practice</a> (JCR Q1)</li>
           <li><a href="https://www.journals.elsevier.com/transportation-research-part-c-emerging-technologies" target="_blank" rel="noopener noreferrer">Transportation Research Part C: Emerging Technologies</a> (JCR Q1)</li>
           <li><a href="https://www.journals.elsevier.com/transportation-research-part-e-logistics-and-transportation-review" target="_blank" rel="noopener noreferrer">Transportation Research Part E: Logistics and Transportation Review</a> (JCR Q1)</li>
@@ -810,7 +851,7 @@ html[data-theme="dark"] .cv-card:hover {
       <div class="cv-service-section">
         <h3 class="cv-service-section-title">Conference Reviewer</h3>
         <ul class="cv-service-list">
-          <li><a href="https://www.trb.org/AnnualMeeting/AnnualMeeting.aspx" target="_blank" rel="noopener noreferrer">Transportation Research Board Annual Meeting</a> (2024-2026)</li>
+          <li><a href="https://www.trb.org/AnnualMeeting/AnnualMeeting.aspx" target="_blank" rel="noopener noreferrer">Transportation Research Board Annual Meeting</a> (2024–2027)</li>
           <li><a href="https://en.wtc-conference.com/" target="_blank" rel="noopener noreferrer">World Transport Convention</a> (2023-2024)</li>
         </ul>
       </div>

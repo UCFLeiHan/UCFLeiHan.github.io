@@ -30,5 +30,5 @@ bibtex: |
     year={2025},
     publisher={Elsevier}
   }
-paperurl: "https://doi.org/10.1016/j.aap.2025.107848"
+paperurl: "https://doi.org/10.1016/j.aap.2024.107848"
 ---

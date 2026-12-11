@@ -8,9 +8,9 @@ I am a Postdoctoral Researcher at the Smart & Safe Transportation (SST) Lab at t
 
 My research focuses on data-driven transportation safety and operation modeling, with a particular emphasis on large-scale connected vehicle (CV) trajectory data applications. Specifically, my work encompasses driving-behavior-enhanced traffic safety modeling, CV-data-based network traffic operation and prediction, and innovative crash analytic methods (see my research [here](/research/)). 
 
-As of 2025, I have published 18 SCI papers in leading transportation journals, including *Accident Analysis & Prevention*, *Analytic Methods in Accident Research*, *Transportation Research Part C*, and *IEEE Transactions on Intelligent Transportation Systems*, with 5 as first author and 4 as corresponding author (see these publications [here](/publications/)). 
+My work on real-time crash prediction, spatial traffic safety analysis, and network-level traffic forecasting appears in *Accident Analysis & Prevention*, *Analytic Methods in Accident Research*, *Transportation Research Part C*, and *IEEE Transactions on Intelligent Transportation Systems*. See my [publications](/publications/).
 
-I also serve as a reviewer for more than 10 transportation journals, including *Accident Analysis & Prevention*, *Transportation Research Part A/C/E*, *Expert Systems with Applications*, and major conferences such as the *Transportation Research Board Annual Meeting* and *World Transport Convention*.
+I serve on the Early Career Editorial Board of *Future Transportation* and as a guest editor for special issues in *Future Transportation* and the *Journal of Advanced Transportation*. I also review for transportation journals and the Transportation Research Board Annual Meeting.
 
 <div class="about-sections-wrapper" style="display: flex; gap: 0.5em; flex-wrap: wrap; margin-top: 0em;">
   <div class="about-section" style="flex: 1; min-width: 300px;">
@@ -51,6 +51,31 @@ I also serve as a reviewer for more than 10 transportation journals, including *
 </h1>
 
 <div class="featured-publications" style="margin-bottom: 2em;">
+  <div class="featured-pub-item" style="margin-bottom: 2em; display: flex; gap: 2em; align-items: flex-start;">
+    <div style="flex: 1; min-width: 0;">
+      <div style="font-size: 1em; line-height: 1.6;">
+        <strong><a href="/publication/2026-12-01-AASTGCN-arterial-traffic-state-prediction" style="color: var(--global-link-color); text-decoration: none;">Arterial Network Traffic State Prediction with Connected Vehicle Data: An Abnormality-Aware Spatiotemporal Network</a></strong>
+        <div style="margin-top: 0.5em; font-size: 0.9em; color: var(--global-text-color);">
+          <em>Transportation Research Part C: Emerging Technologies</em> (2027)
+        </div>
+        <div style="margin-top: 0.4em; font-size: 0.9em; color: var(--global-text-color);">
+          <strong>Lei Han</strong>*, Mohamed Abdel-Aty, Yang-Jun Joo
+        </div>
+        <div style="margin-top: 0.6em; font-size: 0.95em; color: var(--global-text-color); line-height: 1.5;">
+          AASTGCN uses connected vehicle data to predict travel delay and queue length across 1,050 arterial links under normal and abnormal traffic conditions.
+        </div>
+        <div style="margin-top: 0.6em; font-size: 0.95em;">
+          <a href="/AASTGCN/">AASTGCN project page</a>
+        </div>
+      </div>
+    </div>
+    <div style="flex-shrink: 0; width: 280px;">
+      <a href="/publication/2026-12-01-AASTGCN-arterial-traffic-state-prediction">
+        <img src="/images/AASTGCN.png" alt="AASTGCN framework for arterial traffic prediction" style="width: 100%; height: auto; border-radius: 4px; box-shadow: 0 2px 8px rgba(0,0,0,0.1);">
+      </a>
+    </div>
+  </div>
+
   <div class="featured-pub-item" style="margin-bottom: 2em; display: flex; gap: 2em; align-items: flex-start;">
     <div style="flex: 1; min-width: 0;">
       <div style="font-size: 1em; line-height: 1.6;">

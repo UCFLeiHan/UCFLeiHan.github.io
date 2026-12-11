@@ -221,7 +221,7 @@
           // Type filter: if selected, publication type must match
           let matchesType = !selectedType;
           if (selectedType) {
-            const publicationType = getPublicationType(venue);
+            const publicationType = item.getAttribute('data-publication-type') || getPublicationType(venue);
             matchesType = publicationType === selectedType;
           }
           

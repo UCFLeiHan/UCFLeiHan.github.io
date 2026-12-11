@@ -31,5 +31,5 @@ bibtex: |
     year={2026},
     publisher={Elsevier}
   }
-paperurl: "https://doi.org/10.1016/j.trc.2026.105472"
+paperurl: "https://doi.org/10.1016/j.trc.2025.105472"
 ---

@@ -80,15 +80,7 @@
       {% endif %}
 
       <!-- Publication Status -->
-      {% if post.status == 'preprint' %}
-        <p class="archive__item-venue">Preprint{% if post.under_review_venue %}, Under Reviewed in <i>{{ post.under_review_venue }}</i>{% endif %}</p>
-      {% elsif post.status == 'under_review' or post.status == 'under review' %}
-        <p class="archive__item-venue">Under review in <i>{{ post.venue }}</i>{% if post.date %}, {{ post.date | default: "1900-01-01" | date: "%Y" }}{% endif %}</p>
-      {% elsif post.status == 'accepted' %}
-        <p class="archive__item-venue">Accepted by <i>{{ post.venue }}</i>{% if post.date %}, {{ post.date | default: "1900-01-01" | date: "%Y" }}{% endif %}</p>
-      {% else %}
-        <p class="archive__item-venue">Published in <i>{{ post.venue }}</i>{% if post.date %}, {{ post.date | default: "1900-01-01" | date: "%Y" }}{% endif %}</p>
-      {% endif %}
+      <p class="archive__item-venue">{% include publication-status.html publication=post %}</p>
 
       <!-- Description -->
       {% if post.description %}
@@ -114,7 +106,7 @@
                   data-title="{{ post.title | escape }}"
                   data-authors="{{ post.authors | remove: '<strong>' | remove: '</strong>' | remove: '*' | escape }}"
                   data-venue="{{ post.venue | escape }}"
-                  data-year="{{ post.date | date: '%Y' }}"
+                  data-year="{% if post.year %}{{ post.year }}{% else %}{{ post.date | date: '%Y' }}{% endif %}"
                   data-doi="{% if post.doi %}{{ post.doi | escape }}{% endif %}"
                   title="Show citation">Cite</button>
         {% endif %}
