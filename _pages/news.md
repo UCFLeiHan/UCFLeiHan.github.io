@@ -9,8 +9,8 @@ author_profile: true
 
 <div class="news-scroll-container">
   <div class="news-item">
-    <span class="news-date"><strong>2026:</strong></span>
-    <span class="news-text">Our paper on <a href="/publication/arterial-crash-risk-prediction">real-time arterial crash risk prediction</a> was accepted for the <strong>2027 TRB Annual Meeting</strong>. It combines connected vehicle, traffic signal, and weather data to predict and interpret crash risk.</span>
+    <span class="news-date"><strong>12/2026:</strong></span>
+    <span class="news-text">Our <a href="/publication/2026-12-01-AASTGCN-arterial-traffic-state-prediction">AASTGCN paper on arterial traffic state prediction</a> was accepted by <em>Transportation Research Part C: Emerging Technologies</em>. We use connected vehicle data to predict travel delay and queue length under normal and abnormal traffic conditions.</span>
   </div>
 
   <div class="news-item">
