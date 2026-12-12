@@ -12,5 +12,9 @@ status: "accepted"
 under_review_venue: "Accident Analysis & Prevention"
 data: "Connected Vehicle Data; Signal Data; Weather Data"
 objects: "Real-Time Crash Prediction"
+
+header:
+  teaser: publications/2026-12-11-arterial-crash-risk-graphical-abstract.png
+
 description: "This study combines connected vehicle, traffic signal, and weather data to predict and interpret real-time crash risk on arterial roads."
 ---
