@@ -8,7 +8,7 @@ I am a Postdoctoral Researcher at the Smart & Safe Transportation (SST) Lab at t
 
 My research focuses on data-driven transportation safety and operation modeling, with a particular emphasis on large-scale connected vehicle (CV) trajectory data applications. Specifically, my work encompasses driving-behavior-enhanced traffic safety modeling, CV-data-based network traffic operation and prediction, and innovative crash analytic methods (see my research [here](/research/)). 
 
-As of December 2026, I have published 24 journal articles, including papers in *Accident Analysis & Prevention*, *Analytic Methods in Accident Research*, *Transportation Research Part C*, and *IEEE Transactions on Intelligent Transportation Systems*, with 7 as first author and 9 as corresponding author (see these publications [here](/publications/)).
+As of December 2026, I have published 24 journal articles, including papers in *Accident Analysis & Prevention*, *Analytic Methods in Accident Research*, *Transportation Research Part C*, and *IEEE Transactions on Intelligent Transportation Systems*, with 7 as first author and another 4 as corresponding author (see these publications [here](/publications/)).
 
 I also serve as a reviewer for more than 15 transportation journals, including *Accident Analysis & Prevention*, *Transportation Research Part A/C/E*, *Expert Systems with Applications*, and major conferences such as the *Transportation Research Board Annual Meeting* and *World Transport Convention*.
 
