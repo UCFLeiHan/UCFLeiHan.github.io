@@ -67,6 +67,11 @@ I also serve as a reviewer for more than 15 transportation journals, including *
         <div style="margin-top: 0.6em; font-size: 0.95em;">
           <a href="/AASTGCN/">AASTGCN project page</a>
         </div>
+        <div style="margin-top: 0.8em; display: flex; gap: 0.5em; flex-wrap: wrap; align-items: center;">
+          <span style="display: inline-block; padding: 0.2em 0.6em; border-radius: 12px; font-size: 0.75em; font-weight: 500; background-color: #e8f5e9; color: #388e3c; border: 1px solid #a5d6a7;">Traffic State Prediction</span>
+          <span style="display: inline-block; padding: 0.2em 0.6em; border-radius: 12px; font-size: 0.75em; font-weight: 500; background-color: #f3e5f5; color: #7b1fa2; border: 1px solid #ce93d8;">CV Data</span>
+          <span style="display: inline-block; padding: 0.2em 0.6em; border-radius: 12px; font-size: 0.75em; font-weight: 500; background-color: #e3f2fd; color: #1976d2; border: 1px solid #90caf9;">DL</span>
+        </div>
       </div>
     </div>
     <div style="flex-shrink: 0; width: 280px;">
